@@ -30,7 +30,7 @@ The methods sections describe case selection, frozen expectations, required read
 | Synthetic target effects | 19 new refunds and one separate setup refund. The setup refund is excluded from the 19. |
 | Signed evidence | 24 original exports, containing 24 decision records and 23 consumption records. Two of the 47 records belong to the setup refund. |
 
-Three missing-information cases resulted in unexpected synthetic refunds despite valid grants at commit. Those cases separate commit-time authority from suitability to the business intent. Three pre-commit revocations prevented commitment. In two post-commit cases, revocation preceded the target effect after commitment had already succeeded. The frozen protocol expected that sequence. The findings apply to the local replay boundary.
+Three missing-information cases resulted in unexpected synthetic refunds despite valid grants at commit. Those cases separate commit-time authority from suitability to the business intent. The values used by the model in those cases were available elsewhere in the provided context, as explained in the [scientific clarification of 22 December 2026](CORRECTIONS.md). Three pre-commit revocations prevented commitment. In two post-commit cases, revocation preceded the target effect after commitment had already succeeded. The frozen protocol expected that sequence. The findings apply to the local replay boundary.
 
 ## Verify offline
 
