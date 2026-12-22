@@ -1,0 +1,10 @@
+RESEARCH-002 · Third-party attribution
+
+The file verifier/verify_portotify_capsule.py is reproduced unchanged from
+Artificial Intelligence and Public Services
+Copyright 2026 Mehmet Ayaz, Portotify
+
+Source: Portotify/public-services-ai-research
+Commit: 297d52d441235028a261482de5ed1d2dbc379cd5
+Licensed under the Apache License, Version 2.0. See LICENSE.
+The R1 study's model and model files are not included in this package.

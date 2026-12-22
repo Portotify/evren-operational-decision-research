@@ -1,0 +1,11 @@
+# Provenance
+
+The English and Turkish manuscripts come from the R2 editorial release materials. This edition removes private source and database build identifiers and unpublished follow-on details, clarifies the evidence boundary, and adds links to the evidence and verification materials. The PDFs are rendered from the corresponding Markdown manuscripts. The 1.0.0-rc.3 editorial revision clarifies study roles, independence, the recorded consent status, the scope of synthetic cases and the research accounting pause. The four research CSVs and both domain-chart PNGs retain their original bytes. For 1.0.0-rc.3, the two condition-chart subtitles were updated and the charts were regenerated from the unchanged figure counts. Numeric results and plotted values were preserved.
+
+The 24 exports are unchanged final R2 JSON exports. Release filenames use sequential neutral labels. The retained research verification key is the original public-only file. No per-export key copies or mapping to internal filenames are distributed. The [evidence inventory](evidence/INVENTORY.csv) distinguishes signed events from summaries based on separate commitment and synthetic target evidence. It identifies the setup chain without exposing internal record mappings.
+
+The standalone verifier is the unchanged public file `demonstration/verifier/verify_portotify_capsule.py` from R1 Git commit `297d52d441235028a261482de5ed1d2dbc379cd5`. Its SHA-256 is `935b0efcbbe9fee666066833830eac2361f761d38d1e232eda7574d341f1f980`. The R2 batch wrapper invokes that file without modifying it. [Pinned R1 source](https://github.com/Portotify/public-services-ai-research/blob/297d52d441235028a261482de5ed1d2dbc379cd5/demonstration/verifier/verify_portotify_capsule.py)
+
+The package [manifest](SHA256SUMS) covers the version 1.0.0 distribution bytes. It makes no claim about the bytes of unpublished source, provider data, or the full replay archive.
+
+Version 1.0.0 finalizes creator attribution and file-level rights. The bilingual manuscript PDFs were rendered again to include Mehmet Ayaz, Portotify and the release version. Study results, figures, signed records and verification inputs retain the editorial baseline’s content.

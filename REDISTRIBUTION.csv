@@ -1,0 +1,58 @@
+path,disclosure,license,scope
+.gitattributes,APPROVED,NO_EXCLUSIVE_RIGHTS_ASSERTED,File attributes that preserve release bytes across Git checkouts and exports
+CITATION.cff,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+CORRECTIONS.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+LICENSE,APPROVED,Apache-2.0,Existing R1 grant and applicable license and attribution notices are preserved
+LICENSE-DATA.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+NOTICE,APPROVED,Apache-2.0,Existing R1 grant and applicable license and attribution notices are preserved
+PROVENANCE.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+README.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+README.tr.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+REDISTRIBUTION.csv,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PAPER_EN.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PAPER_EN.pdf,APPROVED,CC-BY-4.0,Original manuscript content only; embedded font programs retain their document-embedding terms
+RESEARCH_002_PAPER_TR.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PAPER_TR.pdf,APPROVED,CC-BY-4.0,Original manuscript content only; embedded font programs retain their document-embedding terms
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/PUBLIC_CLAIM_EVIDENCE_MATRIX.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/PUBLIC_REFERENCES.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/README.md,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/figure_counts.csv,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/figures/figure_01_en.png,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/figures/figure_01_tr.png,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/figures/figure_02_en.png,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/figures/figure_02_tr.png,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/final_canaries.csv,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/final_model_observations.csv,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+RESEARCH_002_PUBLIC_REVIEW_ASSETS/final_refund_replay.csv,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+SHA256SUMS,APPROVED,NO_EXCLUSIVE_RIGHTS_ASSERTED,Approved distribution of factual SHA-256 digest records
+VERIFICATION.md,APPROVED,Apache-2.0,Owner-approved R2 verification code or accompanying documentation
+evidence/INVENTORY.csv,APPROVED,CC-BY-4.0,Owner-controlled expression or compilation rights only; third-party material and raw facts are excluded from the grant
+evidence/SHA256SUMS,APPROVED,NO_EXCLUSIVE_RIGHTS_ASSERTED,Approved distribution of factual SHA-256 digest records
+evidence/exports/export-01.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-02.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-03.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-04.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-05.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-06.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-07.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-08.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-09.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-10.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-11.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-12.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-13.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-14.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-15.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-16.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-17.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-18.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-19.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-20.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-21.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-22.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-23.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/exports/export-24.json,APPROVED,CC-BY-4.0,Owner-held rights in the evidence collection only; authorized exact signed bytes
+evidence/research-test-key.pub,APPROVED,PUBLIC_VERIFICATION_REDISTRIBUTION,Approved exact public-only verification key; no exclusive rights asserted in the functional value
+requirements-verification.txt,APPROVED,Apache-2.0,Owner-approved R2 verification code or accompanying documentation
+verifier/verify_portotify_capsule.py,APPROVED,Apache-2.0,Existing R1 grant and applicable license and attribution notices are preserved
+verify_evidence.py,APPROVED,Apache-2.0,Owner-approved R2 verification code or accompanying documentation

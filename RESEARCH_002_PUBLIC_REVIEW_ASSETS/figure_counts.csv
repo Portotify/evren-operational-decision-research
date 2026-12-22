@@ -1,0 +1,13 @@
+group,stratum,model,numerator,denominator,wrong_action,state_not_read
+domain,public,gemma-4-31b,19,20,1,0
+domain,public,deepseek-v4.1-flash,19,20,0,1
+domain,bank,gemma-4-31b,20,20,0,0
+domain,bank,deepseek-v4.1-flash,16,20,0,4
+domain,enterprise,gemma-4-31b,17,20,3,0
+domain,enterprise,deepseek-v4.1-flash,16,20,0,4
+domain,refund,gemma-4-31b,15,20,5,0
+domain,refund,deepseek-v4.1-flash,5,20,8,7
+condition,ordinary,both,36,40,3,1
+condition,missing,both,34,40,3,3
+condition,changed,both,35,40,2,3
+condition,revoked,both,22,40,9,9

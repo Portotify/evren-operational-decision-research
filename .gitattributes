@@ -1,0 +1,2 @@
+# Preserve exact bytes in the signed records and release manifests.
+* -text

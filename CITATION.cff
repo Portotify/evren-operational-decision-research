@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the report described in preferred-citation."
+title: "Evaluating AI Models Through EVREN: Operational Decision-Making, Effect Admissibility and Authority Continuity"
+type: dataset
+version: "1.0.0"
+authors:
+  - family-names: Ayaz
+    given-names: Mehmet
+    affiliation: Portotify
+abstract: "A fully independent Portotify study with bilingual manuscripts, synthetic-case research derivatives, and signed decision and consumption evidence."
+keywords:
+  - EVREN
+  - tool calling
+  - operational governance
+  - synthetic evaluation
+  - verifiable evidence
+identifiers:
+  - type: other
+    value: RESEARCH-002
+preferred-citation:
+  type: report
+  title: "Evaluating AI Models Through EVREN: Operational Decision-Making, Effect Admissibility and Authority Continuity"
+  version: "1.0.0"
+  authors:
+    - family-names: Ayaz
+      given-names: Mehmet
+      affiliation: Portotify
