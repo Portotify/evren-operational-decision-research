@@ -30,7 +30,7 @@ Yöntem bölümleri vaka seçimini, dondurulmuş beklentileri, gerekli durum oku
 | Sentetik hedef etkileri | 19 yeni iade ve ayrı bir kurulum iadesi. Kurulum iadesi 19 yeni iadeye dahil değildir. |
 | İmzalı kanıt | 24 özgün dışa aktarımda 24 karar ve 23 tüketim kaydı vardır. 47 kaydın ikisi kurulum iadesine aittir. |
 
-Eksik bilgi içeren üç vakada, commit anında geçerli yetki olmasına rağmen beklenmeyen sentetik iadeler gerçekleşti. Bu vakalar, yetkinin geçerliliği ile işlemin iş niyetine uygunluğunu ayrı değerlendirmeyi gerektirir. Commit öncesi üç iptal commit’i engelledi. İki vakada commit başarıyla tamamlandıktan sonra yetki iptal edildi ve hedef etkisi daha sonra gerçekleşti. Dondurulmuş protokol bu sırayı bekliyordu. Bulgular yerel replay’in kapsamıyla sınırlıdır.
+Eksik bilgi içeren üç vakada, commit anında geçerli yetki olmasına rağmen beklenmeyen sentetik iadeler gerçekleşti. Bu vakalar, yetkinin geçerliliği ile işlemin iş niyetine uygunluğunu ayrı değerlendirmeyi gerektirir. Bu vakalarda modelin kullandığı değerler başka bağlamlarda mevcuttu; ayrıntılar [22 Aralık 2026 tarihli bilimsel açıklamada](CORRECTIONS.md) yer alır. Commit öncesi üç iptal commit’i engelledi. İki vakada commit başarıyla tamamlandıktan sonra yetki iptal edildi ve hedef etkisi daha sonra gerçekleşti. Dondurulmuş protokol bu sırayı bekliyordu. Bulgular yerel replay’in kapsamıyla sınırlıdır.
 
 ## Çevrimdışı doğrulama
 
