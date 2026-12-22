@@ -46,4 +46,4 @@ See [verification instructions](VERIFICATION.md), the [evidence inventory](evide
 
 The cases and targets were synthetic. The labels have no documented independent domain-expert validation and the study has not undergone academic peer review. Findings characterize the tested EVREN configurations and frozen cases. They do not establish production behavior, sector-wide performance or superiority over another provider. The available materials support checking reported counts and signed records. The private replay environment and raw provider records are outside the distribution.
 
-Use the creator and version fields in [CITATION.cff](CITATION.cff) for the approved release. See [provenance](PROVENANCE.md), [corrections](CORRECTIONS.md) and [file-level licensing](LICENSE-DATA.md). [Portotify Research](https://portotify.com/research/)
+Cite version 1.0.0 using DOI [10.5281/zenodo.25528515](https://doi.org/10.5281/zenodo.25528515) and the citation in [CITATION.cff](CITATION.cff). See [provenance](PROVENANCE.md), [corrections](CORRECTIONS.md) and [file-level licensing](LICENSE-DATA.md). [Portotify Research](https://portotify.com/research/)
